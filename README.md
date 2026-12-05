@@ -13,4 +13,3 @@ A simple, lightweight, and open-source project built to make everyday tasks easi
 
 ```bash
 git clone https://github.com/username/project-nova.git
-cd project-nova
